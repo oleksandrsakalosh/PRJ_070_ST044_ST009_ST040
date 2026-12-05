@@ -155,7 +155,31 @@ Nasledujúce rozmery sú osovo zarovnané obálky vypočítané z binárnych STL
 
 [PRINT-AND-ASSEMBLY.txt](../../../assets/model/PRINT-AND-ASSEMBLY.txt) uvádza orientáciu dielov, mierku a kontrolu konektorov. Jeho autor hlási uzavreté siete a digitálnu kontrolu nominálnych obálok elektroniky. Táto analýza nezávisle overila binárnu dĺžku súborov, počty trojuholníkov a obálky; fyzický fit a výsledok tlače nie sú potvrdené.
 
-Kryt podľa používateľa zatiaľ nie je vytlačený. TODO: zdroj CAD, autorstvo/revízia, vzťah snímky k tejto sade, meranie displeja a skúška fit-test dielu.
+Kryt je podľa používateľa hotový. TODO: zdroj CAD, autorstvo/revízia, vzťah snímky k tejto sade, meranie displeja a skúška fit-test dielu.
+
+### Komponenty zariadenia
+
+![Komponenty zariadenia](../../../assets/diagrams/d4-komponenty.png)
+
+*Obrázok: Komponenty zariadenia (export z Enterprise Architect). Názvy v diagrame sa upravia podľa aktuálnej terminológie (Kryt, MemoBox Junior).*
+
+### Menu a priebeh hier
+
+![Stavový diagram menu a hier](../../../assets/diagrams/d4-menu-a-priebeh-hier.png)
+
+*Obrázok: Stavový diagram aplikácie (ilustračný diagram pripravený mimo EA).*
+
+### Hardvér – schéma prepojenia
+
+![Schéma hardvéru MemoBox Junior](../../../assets/diagrams/hardware-schema.png)
+
+*Obrázok: Komponenty a ich prepojenie (schéma).*
+
+### Hardvér – ilustrácia komponentov
+
+![Ilustrácia komponentov MemoBox Junior](../../../assets/diagrams/hardware-ilustracia.png)
+
+*Obrázok: Ilustrácia súčastí zariadenia a ich zloženia do hotového produktu.*
 
 ## Navigácia
 

@@ -145,6 +145,12 @@ fm_reserved2: ""
 
 TODO: potvrdiť termíny, vlastníkov bodov 1/2/4/5 a záložnú výrobnú možnosť. Ide o návrh poradia prác, nie schválený harmonogram.
 
+### Roadmap projektu
+
+![Roadmap projektu MemoBox Junior](../../../../assets/diagrams/d1-roadmap.png)
+
+*Obrázok: D1 – Management Roadmap (export z Enterprise Architect). Os zobrazuje priebeh projektu v 12 etapách (0 – 11).*
+
 ## Navigácia
 
 - [↩️ Späť](../index.md)

@@ -141,6 +141,12 @@ Projekt spája softvér, elektroniku a fyzický návrh do samostatného zariaden
 
 Poster formuluje využitie pri pamäťových hrách detí v materských školách. Táto hodnota je hypotéza; rozhovory s pedagógmi a overenie vhodnosti ešte nie sú doložené. Osobnú motiváciu každého člena treba doplniť samostatne.
 
+### Zainteresované strany
+
+![Zainteresované strany projektu MemoBox Junior](../../../assets/diagrams/d2-zainteresovane-strany.png)
+
+*Obrázok: Zainteresované strany projektu (ilustračný diagram pripravený mimo EA). Vzťah detí a pedagógov je hypotéza z posteru, nie overené zistenie.*
+
 ## Podrobné sekcie
 
 - [01.StakeholderAnalysis](./01.StakeholderAnalysis/index.md)

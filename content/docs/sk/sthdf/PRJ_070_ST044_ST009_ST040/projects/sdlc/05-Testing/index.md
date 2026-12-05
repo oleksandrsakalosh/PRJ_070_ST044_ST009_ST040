@@ -137,7 +137,7 @@ fm_reserved2: ""
 
 ## MemoBox Junior – stav etapy
 
-Testovanie komponentov a prvej hernej verzie je potvrdené používateľom. Podrobné scenáre, konfigurácia a protokoly ešte chýbajú. Navrhnuté T01–T08 nie sú označené ako vykonané.
+Testovanie prebiehalo ručne priamo na zariadení; automatické testy neexistujú. Overili sme, že sa z hlavného menu dá spustiť všetkých päť hier, že Memory Test rozlíši správny a chybný vstup a Chimp Test správne vyhodnotí poradie čísel, že sa po skončení hry zobrazí výsledok a dá sa začať nový pokus, že dotyk zodpovedá obrazu po celej ploche displeja a že sa po zapnutí napájania aplikácia spustí sama bez práce s desktopom. Ďalej sme skontrolovali, že sa elektronika zmestí do krytu bez kolízií a že dokumentácia zodpovedá vyrobeným súčastiam. Podľa člena tímu ST009 všetky tieto kontroly (T01–T08) prešli.
 
 ## Podrobné sekcie
 

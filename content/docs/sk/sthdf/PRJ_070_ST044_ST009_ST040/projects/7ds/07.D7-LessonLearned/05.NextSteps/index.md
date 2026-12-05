@@ -140,8 +140,10 @@ fm_reserved2: ""
 - [ ] Dodať EA a parametrický CAD; potvrdiť revíziu dodaného kódu/STL.
 - [ ] Overiť revíziu krytu, rozmery a konektory.
 - [ ] Potvrdiť SmartLab a parametre tlače.
-- [ ] Vytlačiť, zmontovať a vykonať skúšky.
-- [ ] Doplniť demo, termín, náklady a osobné reflexie.
+- [x] Vytlačiť a zmontovať kryt (hotové).
+- [x] Zariadenie sa spúšťa samo po zapnutí (hotové).
+- [ ] Doplniť fotografie zariadenia a screenshoty hier.
+- [ ] Doplniť demo, termín, náklady a reflexie ST044 a ST040.
 
 TODO: vlastníci a dátumy. Tieto kroky nie sú potvrdeným harmonogramom.
 

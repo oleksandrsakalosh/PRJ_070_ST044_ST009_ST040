@@ -146,6 +146,12 @@ fm_reserved2: ""
 
 Nie je doložený konkrétny zákazník, škôlka ani pilotné používanie.
 
+### Mapa zainteresovaných strán
+
+![Zainteresované strany projektu MemoBox Junior](../../../../assets/diagrams/d2-zainteresovane-strany.png)
+
+*Obrázok: Zainteresované strany projektu (ilustračný diagram pripravený mimo EA). Vzťah detí a pedagógov je hypotéza z posteru, nie overené zistenie.*
+
 ## Navigácia
 
 - [↩️ Späť](../index.md)

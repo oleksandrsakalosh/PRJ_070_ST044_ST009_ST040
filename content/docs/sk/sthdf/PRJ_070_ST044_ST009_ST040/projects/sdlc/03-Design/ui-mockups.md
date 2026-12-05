@@ -137,7 +137,7 @@ fm_reserved2: ""
 
 ## Rozhranie podľa dodaného kódu
 
-Menu Memory Testing Device obsahuje päť volieb: Memory Test, Chimp Test, Whack-a-Mole, Rock-Paper-Scissors a Reaction Time. Logický priestor má 800 × 480 px; aplikácia používa fullscreen a škálovanie Pygame.
+Menu MemoBox Junior obsahuje päť volieb: Memory Test, Chimp Test, Whack-a-Mole, Rock-Paper-Scissors a Reaction Time. Logický priestor má 800 × 480 px; aplikácia používa fullscreen a škálovanie Pygame.
 
 - **Memory:** 4 × 4 polí po 80 px, medzera 14 px. Sekvencia má level + 2 prvky, prvá úroveň tri. Zobrazenie prvku 0,6 s, medzi prvkami 0,25 s; chyba ukončí hru a zobrazí aktuálnu úroveň.
 - **Chimp:** 5 × 4 polí po 78 px, medzera 10 px. Čísla sú viditeľné 1,2 s; dovtedy sa herné kliknutia ignorujú. Po skrytí sa vyberajú vzostupne. Počet čísel min(level + 2, 20); chyba zobrazí aktuálnu úroveň.
@@ -148,6 +148,12 @@ Menu Memory Testing Device obsahuje päť volieb: Memory Test, Chimp Test, Whack
 Pri hrách je Back to Menu. Spoločný výsledok má Play Again a Back to Menu. Esc ukončuje aplikáciu.
 
 [Poster](../../../assets/poster.png) ilustruje pôvodný dvojherný koncept; nie je screenshotom tejto päťhernej verzie. UI je anglické; veková vhodnosť, dotyková ergonómia a reálne screenshoty: TODO.
+
+### Menu a priebeh hier
+
+![Stavový diagram menu a hier](../../../assets/diagrams/d4-menu-a-priebeh-hier.png)
+
+*Obrázok: Stavový diagram aplikácie (ilustračný diagram pripravený mimo EA).*
 
 ## Navigácia
 

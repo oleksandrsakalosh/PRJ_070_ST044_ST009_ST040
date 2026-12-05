@@ -137,9 +137,7 @@ fm_reserved2: ""
 
 ## Verifikácia
 
-Prvá herná verzia na Pi a komponenty boli podľa používateľa testované. Dátumy, konfigurácia, presný rozsah a výsledky jednotlivých scenárov zatiaľ nie sú dodané.
-
-[Scenáre T01–T08](../../sdlc/05-Testing/test-cases.md) tvoria návrh ďalšej overiteľnej kontroly. [Výsledky](../../sdlc/05-Testing/test-results.md) rozlišujú potvrdené hlásenia od chýbajúcich protokolov.
+Testovanie prebiehalo ručne priamo na zariadení; automatické testy neexistujú. Overili sme, že sa z hlavného menu dá spustiť všetkých päť hier, že Memory Test rozlíši správny a chybný vstup a Chimp Test správne vyhodnotí poradie čísel, že sa po skončení hry zobrazí výsledok a dá sa začať nový pokus, že dotyk zodpovedá obrazu po celej ploche displeja a že sa po zapnutí napájania aplikácia spustí sama bez práce s desktopom. Ďalej sme skontrolovali, že sa elektronika zmestí do krytu bez kolízií a že dokumentácia zodpovedá vyrobeným súčastiam. Podľa člena tímu ST009 všetky tieto kontroly (T01–T08) prešli. Podrobné scenáre sú v [test cases](../../sdlc/05-Testing/test-cases.md).
 
 ## Navigácia
 

@@ -138,7 +138,14 @@ fm_reserved2: ""
 ## Individuálne doplnenie
 
 - **ST044 – Sakalosh Oleksandr, Bc.:** TODO osobný obsah / vlastný príspevok.
-- **ST009 – Lykhachov Yehor, Bc.:** TODO osobný obsah / vlastný príspevok.
+- **ST009 – Lykhachov Yehor, Bc.:**
+  1. **Čo bolo najľahšie:** vymyslieť a naplánovať projekt. Nápad prišiel sám od seba.
+  2. **Čo bolo najťažšie:** realizácia nápadu. Problémy s hardvérom a ťažkosti pri vývoji softvéru.
+  3. **Čo nové som sa naučil:** zostaviť hardvér, čo som predtým nikdy nerobil.
+  4. **Čo by som urobil inak:** dôkladnejšie by som rozdelil roly členov projektu, aby som sa vyhol chaosu.
+  5. **Súvislosť s praxou:** budem ďalej písať aplikácie v Pythone a chcem sa v najbližšom čase viac ponoriť do hardvéru.
+  6. **Veta pre spolužiakov:** realizácia je tieň plánovania.
+  7. **Odporúčanie na zlepšenie predmetu:** povinné zaškolenie k technológiám SmartLabu a povinná realizácia produktov týchto technológií v projekte.
 - **ST040 – Mareček Ján, Bc.:** TODO osobný obsah / vlastný príspevok.
 
 Nasledujúce body sú pôvodné pokyny šablóny. Životopis, osobná reflexia ani publikovaný KNIFE sa z komunikácie nedopĺňajú automaticky.

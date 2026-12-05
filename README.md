@@ -14,7 +14,7 @@ Tímová dokumentácia predmetu **Systémové myslenie v IT a digitálna fabrik�
 MemoBox Junior je stolové zariadenie s Raspberry Pi a dotykovým displejom
 pre päť hier (pôvodne Memory a Chimp) vo vlastnom 3D tlačenom kryte.
 Komponenty sú podľa potvrdenia používateľa dodané a testované; prvá verzia hry
-bola testovaná na Pi. Kryt zatiaľ nie je vytlačený.
+bola testovaná na Pi. Kryt je hotový.
 
 **TODO:** dodať EA a parametrický CAD od kolegov, podrobné výsledky skúšok,
 termín a náklady. Príspevky členov sú evidované v Project Summary. Kód memory.py, päť STL

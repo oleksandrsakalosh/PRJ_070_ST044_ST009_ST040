@@ -154,6 +154,24 @@ Ide o rekonštrukciu zámeru z komunikácie, nie o export existujúceho EA model
 
 TODO: EA zdroj, systémový kontext, rozhrania, väzby na FR/HW požiadavky a reálne zapojenie.
 
+### Komponenty zariadenia
+
+![Komponenty zariadenia](../../../assets/diagrams/d4-komponenty.png)
+
+*Obrázok: Komponenty zariadenia (export z Enterprise Architect).*
+
+### Schéma hardvéru
+
+![Schéma hardvéru MemoBox Junior](../../../assets/diagrams/hardware-schema.png)
+
+*Obrázok: Komponenty a ich prepojenie (schéma).*
+
+### Menu a priebeh hier
+
+![Stavový diagram menu a hier](../../../assets/diagrams/d4-menu-a-priebeh-hier.png)
+
+*Obrázok: Stavový diagram aplikácie (ilustračný diagram pripravený mimo EA).*
+
 ## Navigácia
 
 - [↩️ Späť](./index.md)

@@ -156,7 +156,7 @@ Cieľom je stolové zariadenie na hry s krátkodobou pamäťou. Raspberry Pi má
 | Hardvér | Komponenty objednané, dodané a testované podľa používateľa | Presné modely, konfigurácia a protokoly |
 | Kryt | Snímka modelu; STL zdieľané v chate | STL a handoff dostupné; TODO CAD, fyzický fit a tlač |
 | Systémový model | Hlásená práca v EA | EA súbor a exporty diagramov |
-| Výroba a montáž | Kryt podľa používateľa nie je vytlačený | Termín tlače, hotový kryt, fotografie montáže |
+| Výroba a montáž | Kryt je podľa používateľa hotový | Fotografie krytu a montáže |
 | Overenie | Test prvej verzie na Pi potvrdený; protokol chýba | Výsledky podľa navrhnutých scenárov |
 
 ![Návrh krytu MemoBox Junior](../assets/model.png)

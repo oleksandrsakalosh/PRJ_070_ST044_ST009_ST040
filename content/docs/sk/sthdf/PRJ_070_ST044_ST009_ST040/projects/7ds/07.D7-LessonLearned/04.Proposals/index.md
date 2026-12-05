@@ -137,9 +137,13 @@ fm_reserved2: ""
 
 ## Projektové doplnenie
 
-Návrhy: uchovávať kód/CAD/EA vo verziách, doplniť testy T01–T08 a overiť hodnotu s pedagógom. TODO potvrdiť priority a vlastníkov.
+Návrhy: uchovávať kód/CAD/EA vo verziách, overiť hodnotu s pedagógom. TODO potvrdiť priority a vlastníkov.
 
-Sekcia **Proposals** – vyplňte obsah podľa potreby.
+Návrhy z reflexie ST009:
+
+- Na začiatku projektu jasne rozdeliť roly členov tímu.
+- Zaviesť povinný inštruktáž k technológiám SmartLab a ich povinné použitie v projektoch.
+- Autonómia zariadenia: napájanie z batérie alebo power banky namiesto adaptéra. Je to len nápad, nebol overený a vyžaduje vhodný 5 V zdroj.
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

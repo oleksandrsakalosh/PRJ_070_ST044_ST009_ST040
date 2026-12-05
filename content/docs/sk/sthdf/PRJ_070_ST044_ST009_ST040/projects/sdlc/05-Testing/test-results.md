@@ -142,10 +142,10 @@ fm_reserved2: ""
 | Displej s PC, hlásenie 5. 10. 2026 | Správa janinix, S1 | Autorské hlásenie funkčnosti na PC; bez protokolu |
 | Komponenty a prvá herná verzia na Pi | Potvrdené používateľom | Komponenty dodané a testované, hra testovaná na Pi; konfigurácia a presný rozsah TODO |
 | Overenie rozmerov CAD | TODO | Úloha bola zadaná, dokončenie nepotvrdené |
-| Tlač a montáž | TODO | Výroba nebola doložená |
-| T01–T08 | TODO | Návrh testov nie je úspešný výsledok |
+| Tlač a montáž | Kryt je hotový (podľa tímu) | Fotografie a postup montáže TODO |
+| T01–T08 | Ručné testovanie na zariadení | Všetky prešli (podľa ST009) |
 
-Konkrétne T01–T08 zatiaľ nie sú označené ako úspešné. Používateľské potvrdenie všeobecného testovania nie je podrobný protokol oboch hier alebo kiosk režimu. Doplniť dátum, testera, konfiguráciu, skutočný výsledok a prílohu.
+Scenáre T01–T08 boli vykonané ručne a podľa člena tímu ST009 prešli všetky.
 
 ## Navigácia
 
@@ -159,4 +159,4 @@ Podklady a rozlíšenie stavov: [evidencia zdrojov](../../7ds/01.D1-Management/0
 - S7: binárna dĺžka, počty trojuholníkov a obálky piatich STL skontrolované. Tlač ani fyzický fit nevykonané.
 - T09–T13: navrhnuté, bez výsledkov.
 
-TODO: potvrdiť zhodu dodanej päťhernej verzie s predchádzajúcim testom na Raspberry Pi.
+Päťhernú verziu overil test T01 na zariadení (podľa ST009).

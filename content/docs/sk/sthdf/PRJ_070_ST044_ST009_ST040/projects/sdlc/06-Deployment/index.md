@@ -137,12 +137,20 @@ fm_reserved2: ""
 
 ## MemoBox Junior – stav etapy
 
-Hra bola podľa používateľa testovaná na Pi; finálne zostavené zariadenie nie je doložené. Kiosk, verzia nasadenia, video a postup obnovy: TODO.
+Zariadenie je zostavené a kryt je hotový. Aplikácia memory.py beží na Raspberry Pi 3 Model A+ a spúšťa sa automaticky po zapnutí napájania (autostart funguje, podľa člena tímu ST009). Overenie bolo manuálne.
+
+TODO: verzia nasadenia, video reálneho behu, fotografie hotového zariadenia a postup obnovy microSD.
 
 ## Podrobné sekcie
 
 - [demo links](./demo-links.md)
 - [release procedure](./release-procedure.md)
+
+### Od zapnutia po hru
+
+![Postup spustenia aplikácie MemoBox Junior](../../../assets/diagrams/d5-postup-spustenia.png)
+
+*Obrázok: Postup spustenia zariadenia (ilustračný diagram pripravený mimo EA).*
 
 ## Navigácia
 

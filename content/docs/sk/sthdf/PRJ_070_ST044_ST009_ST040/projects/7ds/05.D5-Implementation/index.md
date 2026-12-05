@@ -139,9 +139,21 @@ fm_reserved2: ""
 
 Používateľ potvrdil dodanie a testovanie komponentov a prvú verziu hry testovanú na Pi. To potvrdzuje priebežný prototypový stav; nepreukazuje test každého požiadavkového scenára.
 
-Kryt nie je vytlačený. Výroba, montáž a spoločné skúšky v kryte zostávajú ďalšími krokmi.
+Kryt je hotový. Montáž a spoločné skúšky v kryte zostávajú ďalšími krokmi.
 
 [Implementácia a podklady](../../sdlc/04-Implementation/index.md)
+
+### Nasadenie aplikácie
+
+![Nasadenie aplikácie](../../../assets/diagrams/d5-nasadenie.png)
+
+*Obrázok: Diagram nasadenia (export z Enterprise Architect).*
+
+### Od zapnutia po hru
+
+![Postup spustenia aplikácie MemoBox Junior](../../../assets/diagrams/d5-postup-spustenia.png)
+
+*Obrázok: Postup spustenia zariadenia (ilustračný diagram pripravený mimo EA). Podľa používateľa je automatické spustenie nastavené a funguje.*
 
 ## Navigácia
 

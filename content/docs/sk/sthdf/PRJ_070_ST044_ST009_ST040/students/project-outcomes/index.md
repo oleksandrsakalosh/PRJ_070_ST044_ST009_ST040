@@ -135,17 +135,26 @@ fm_reserved2: ""
 
 # 📦 Project Outcomes
 
-## Dostupné výstupy k 16. 11. 2026
+## Dostupné výstupy k 1. 12. 2026
 
 | Výstup | Stav | Dôkaz / obmedzenie |
 |---|---|---|
 | Vizuálny model krytu | Dostupný | [Snímka modelu](../../assets/model.png); bez rozmerového overenia |
 | Poster | Dostupný | [MemoBox Junior](../../assets/poster.png); propagačný koncept |
-| Herný softvér | Prvá verzia vyvinutá a testovaná na Pi podľa používateľa | Používateľské potvrdenie; [memory.py](../../assets/software/memory.py); TODO demo a verzia testu |
+| Herný softvér | Funkčný na Raspberry Pi podľa používateľa | Používateľské potvrdenie; [memory.py](../../assets/software/memory.py); manuálne testovanie; TODO demo a verzia testu |
 | STL a montážny handoff | Dostupné | [Päť dielov a rozmery](../../projects/7ds/04.D4-Design/index.md); parametrický CAD TODO |
-| Systémové diagramy | Rozpracovanosť hlásená | TODO EA a exporty |
-| Vytlačený a zmontovaný prototyp | Nepotvrdený | TODO fotografie a postup |
-| Test komponentov a hry na Pi | Potvrdený používateľom | TODO konfigurácia, rozsah a výsledky |
+| Systémové diagramy | Dostupné (exporty z EA a doplnené ilustrácie) | [D1 Roadmap](../../assets/diagrams/d1-roadmap.png), [Požiadavky](../../assets/diagrams/d3-poziadavky.png), [Komponenty](../../assets/diagrams/d4-komponenty.png), [Nasadenie](../../assets/diagrams/d5-nasadenie.png), [Stavový diagram](../../assets/diagrams/d4-menu-a-priebeh-hier.png); [Zainteresované strany](../../assets/diagrams/d2-zainteresovane-strany.png), [Postup spustenia](../../assets/diagrams/d5-postup-spustenia.png), [Poučenia](../../assets/diagrams/d7-ponaucenia.png); TODO dokončiť všetky diagramy v EA modeli |
+| Vytlačený a zmontovaný prototyp | Kryt je hotový podľa používateľa | TODO fotografie a postup |
+| Test komponentov a hry na Pi | Opakovane manuálne otestované; T01–T08 prešli (podľa ST009) | Bez automatických testov |
+
+### Odkazy
+
+- **Repozitár projektu:** [PRJ_070_ST044_ST009_ST040](https://github.com/oleksandrsakalosh/PRJ_070_ST044_ST009_ST040)
+- **Video / demo:** zatiaľ nie je k dispozícii. Fotografie zariadenia a exporty diagramov sa doplnia po dokončení textovej časti dokumentácie.
+
+### Spôsob testovania
+
+Softvér a zariadenie boli testované výlučne manuálne a opakovane. Najviac pozornosti vyžadoval softvér, ktorý tím viackrát prešiel ručne priamo na zariadení. Automatické ani počítačové testy (napríklad jednotkové testy) neboli vytvorené. Scenáre T01–T08 prešli (podľa ST009).
 
 ### Plán verzus dosiahnutý stav
 
@@ -156,8 +165,8 @@ Zámerom je kompletné zariadenie; pôvodný koncept má dve hry, dodaný kód p
 - [ ] Potvrdenie, že dodaný memory.py zodpovedá verzii testovanej na Pi.
 - [ ] Parametrický CAD a fotografie vyrobených častí (STL už dodané).
 - [ ] EA diagramy a väzba na požiadavky.
-- [ ] Video alebo fotografie behu oboch hier na zariadení.
-- [ ] Protokol testov a individuálne príspevky potvrdené členmi.
+- [ ] Video alebo fotografie behu všetkých piatich hier na zariadení.
+- [ ] Individuálne príspevky potvrdené členmi.
 
 [Projektový dashboard](../../projects/index.md)
 

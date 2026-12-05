@@ -141,5 +141,11 @@ Analýza rieši rozmerovú kompatibilitu, priestor pre káble, dostupnosť výro
 
 Zdroje, analýzy a vstupy.
 
+### Požiadavky na systém
+
+![Požiadavky na systém MemoBox Junior](../../../assets/diagrams/d3-poziadavky.png)
+
+*Obrázok: Požiadavky na systém (export z Enterprise Architect).*
+
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

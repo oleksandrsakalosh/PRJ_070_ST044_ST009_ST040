@@ -137,16 +137,20 @@ fm_reserved2: ""
 
 ## Finálna prezentácia – pracovná osnova
 
-Podklad podľa stavu 16. 11. 2026; nejde o záznam uskutočnenej finálnej prezentácie.
+Podklad podľa stavu 1. 12. 2026; nejde o záznam uskutočnenej finálnej prezentácie.
 
 1. Zámer a cieľová skupina, potvrdený rozsah.
 2. Systémový kontext, požiadavky a architektúra.
-3. Softvér a pravidlá oboch hier; TODO živé demo.
+3. Softvér a pravidlá všetkých piatich hier; TODO živé demo.
 4. CAD, kontrola rozmerov a výroba; TODO snímky výroby a montáže.
-5. Overenie: očakávania, výsledky, chyby a obmedzenia; TODO protokoly.
+5. Overenie: očakávania, výsledky, chyby a obmedzenia; testy T01–T08 prešli (podľa ST009).
 6. Plán verzus skutočné výsledky a ďalšie kroky.
 
 Časový rámec pôvodnej šablóny: 10–12 minút + otázky; TODO potvrdiť pokyny aktuálneho ročníka.
+
+**Súbor prezentácie:** [MemoBox-Junior-final-prezentacia.pptx](../../assets/presentation/MemoBox-Junior-final-prezentacia.pptx) (25 slajdov, slovensky, s poznámkami pre rečníka).
+
+TODO v prezentácii: fotografia krytu, snímky obrazovky hier a fotografia hotového zariadenia (slajdy 16 a 18); diagramy komponentov a nasadenia sa do prezentácie doplnia po úprave názvov v EA.
 
 [Zoznam aktuálnych výstupov](../project-outcomes/index.md) · [Pitch a poster](../pitch-presentation/index.md)
 

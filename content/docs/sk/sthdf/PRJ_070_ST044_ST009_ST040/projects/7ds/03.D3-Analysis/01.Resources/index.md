@@ -148,6 +148,12 @@ fm_reserved2: ""
 
 Približne 100 EUR je historický AI odhad, nie súčet skutočných nákladov.
 
+### Zdroje projektu
+
+![Zdroje projektu MemoBox Junior](../../../../assets/diagrams/d3-zdroje-projektu.png)
+
+*Obrázok: Zdroje projektu (ilustračný diagram pripravený mimo EA).*
+
 ## Navigácia
 
 - [↩️ Späť](../index.md)

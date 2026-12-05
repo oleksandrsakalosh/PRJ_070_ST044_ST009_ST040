@@ -139,7 +139,11 @@ fm_reserved2: ""
 
 Návrh praxe: ukladať zdroje a výsledky priebežne, pred tlačou kontrolovať rozmery aj konektory. TODO: členovia doplnia skutočne overené postupy.
 
-Sekcia **Best Practice** – vyplňte obsah podľa potreby.
+Z reflexie ST009 (osobný pohľad):
+
+- Nápad bol jasný od začiatku, preto bolo plánovanie a návrh zariadenia jednoduché.
+- Softvér sme opakovane overovali manuálne priamo v hre, kde sa chyby prejavili najrýchlejšie.
+- Dotyk sa v aplikácii správa ako kliknutie myšou, takže ten istý kód sa dal vyvíjať na notebooku aj na zariadení.
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

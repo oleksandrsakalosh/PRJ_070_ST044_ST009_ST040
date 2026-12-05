@@ -139,7 +139,12 @@ fm_reserved2: ""
 
 TODO: tím doplní konkrétne neúspešné postupy, ich následky a nápravu. Zo súkromnej neformálnej komunikácie sa osobné hodnotenie členov neodvodzuje.
 
-Sekcia **Bad Practice** – vyplňte obsah podľa potreby.
+Z reflexie ST009 (osobný pohľad):
+
+- Roly členov tímu neboli rozdelené dostatočne jasne, čo vyvolalo chaos v práci. Nabudúce treba roly určiť na začiatku.
+- Skladanie hardvéru bolo prvou takouto skúsenosťou, preto sa objavili problémy, ktoré sme riešili za pochodu.
+- Realizácia bola oproti plánovaniu oveľa náročnejšia: plán dával len obraz, skutočné problémy prišli pri hardvéri a pri vývoji softvéru.
+- Technológie SmartLab sme mali v projekte využiť povinne a po úvodnom inštruktáži.
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

@@ -139,7 +139,13 @@ fm_reserved2: ""
 
 TODO: doplniť reprodukovateľné chyby a overené opravy. Potenciálna kolízia HDMI je riziko návrhu, nie potvrdená porucha vyrobeného zariadenia.
 
-Sekcia **Troubleshooting** – vyplňte obsah podľa potreby.
+Skutočné problémy zo spúšťania na zariadení:
+
+| Problém | Riešenie |
+|---|---|
+| Súbor v `/boot/firmware` sa nedá uložiť (permission denied) | Pracovnú kópiu skriptu držať v domovskom priečinku (`~`), nie v `/boot/firmware`. |
+| Horný panel úloh orezáva hru zdola | Spustiť okno na celú obrazovku: `pygame.FULLSCREEN \| pygame.SCALED`. |
+| Na obrazovke sa neobjaví klávesnica | Zariadenie sa ovláda dotykom; texty sa nezadávajú, preto sa klávesnica pre hry nevyžaduje. |
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

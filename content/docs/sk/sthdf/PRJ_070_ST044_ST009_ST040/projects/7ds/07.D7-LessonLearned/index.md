@@ -142,7 +142,13 @@ fm_reserved2: ""
 - Závislosť od termínu dielne treba sledovať ako projektové riziko.
 - Propagačný poster musí zostať odlíšený od technických výsledkov.
 
-Ide o syntézu dokumentátora, nie o osobnú reflexiu členov. TODO: každý člen doplní vlastnú skúsenosť po príslušnej práci.
+Ide o syntézu dokumentátora, nie o osobnú reflexiu členov. Reflexia ST009 je spísaná v [osobnej reflexii](../../../students/reflexia/index.md). TODO: reflexie ST044 a ST040.
+
+### Prehľad poučení
+
+![Poučenia z projektu MemoBox Junior](../../../assets/diagrams/d7-ponaucenia.png)
+
+*Obrázok: Poučenia podľa reflexie ST009 (ilustračný diagram pripravený mimo EA). Reflexie ST044 a ST040 zatiaľ chýbajú.*
 
 ## Podrobné sekcie
 

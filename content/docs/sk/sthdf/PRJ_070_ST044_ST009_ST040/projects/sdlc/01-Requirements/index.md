@@ -144,6 +144,12 @@ Požiadavky FR-01 až FR-06, HW-01 a DOC-01 sú rekonštruované zo zámeru. TOD
 - [non functional](./non-functional.md)
 - [user stories](./user-stories.md)
 
+### Diagram požiadaviek
+
+![Požiadavky na systém MemoBox Junior](../../../assets/diagrams/d3-poziadavky.png)
+
+*Obrázok: Požiadavky na systém (export z Enterprise Architect).*
+
 ## Navigácia
 
 - [↩️ Späť](../index.md)
@@ -152,7 +158,7 @@ Podklady a rozlíšenie stavov: [evidencia zdrojov](../../7ds/01.D1-Management/0
 
 ## Rozšírený rozsah podľa dodaného memory.py
 
-Pôvodný zámer mal dve hry. S6 dokladá navyše nasledujúce implementované funkcie; formálne prijatie rozšíreného rozsahu je TODO.
+Pôvodný zámer mal dve hry. S6 dokladá navyše nasledujúce implementované funkcie; rozšírený rozsah piatich hier potvrdil používateľ.
 
 | ID | Funkcia v dodanom zdroji | Navrhnutá kontrola |
 |---|---|---|
@@ -160,4 +166,4 @@ Pôvodný zámer mal dve hry. S6 dokladá navyše nasledujúce implementované f
 | FR-08 | Rock-Paper-Scissors s priebežnými počítadlami | T10 |
 | FR-09 | Reaction Time s piatimi kolami a priemerom v ms | T11 |
 
-FR-06 (automatické spustenie) nie je implementované dodanou boot konfiguráciou. Dodané STL rozširujú HW-01 o fyzickú skúšku konektorov T13. V kóde je fullscreen; testovanie na Pi je používateľské potvrdenie, nie výsledok kontrol T01–T13.
+FR-06 (automatické spustenie) je podľa používateľa nastavené na zariadení; konfigurácia nie je súčasťou repozitára. Dodané STL rozširujú HW-01 o fyzickú skúšku konektorov T13. V kóde je fullscreen; testovanie na Pi je používateľské potvrdenie, nie výsledok kontrol T01–T13.

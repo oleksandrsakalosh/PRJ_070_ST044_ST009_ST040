@@ -157,7 +157,7 @@ Logické rozlíšenie 800 × 480; plná obrazovka so škálovaním; slučka ciel
 
 App drží stav menu/hra/result a posledné skóre. Výsledok sa neukladá do súboru, databázy ani na server. Play Again vytvorí novú inštanciu hry; Esc alebo zatvorenie okna ukončí aplikáciu.
 
-Názov v menu/okne je ešte Memory Testing Device, nie MemoBox Junior. Nie je dodaná konfigurácia automatického spustenia po boote. Plná obrazovka aplikácie sama osebe nie je nastavenie kiosk režimu OS.
+Názov v menu/okne je MemoBox Junior. Automatické spustenie po boote je podľa používateľa nastavené na zariadení; konfigurácia nie je súčasťou repozitára. Plná obrazovka aplikácie sama osebe nie je nastavenie kiosk režimu OS.
 
 TODO: verzia Python/Pygame použitá na Pi, pôvodný commit, autorstvo a licencia zdroja; potvrdiť, či ide presne o verziu predtým testovanú na Pi.
 

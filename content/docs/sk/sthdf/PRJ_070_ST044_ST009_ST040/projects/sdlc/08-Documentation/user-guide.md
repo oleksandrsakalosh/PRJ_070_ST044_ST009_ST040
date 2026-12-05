@@ -137,7 +137,7 @@ fm_reserved2: ""
 
 ## Ovládanie dodanej verzie podľa kódu
 
-Po spustení memory.py sa otvorí menu Memory Testing Device s piatimi voľbami. Automatické spustenie po zapnutí Pi zatiaľ nie je doložené.
+Po spustení memory.py sa otvorí menu MemoBox Junior s piatimi voľbami. Automatické spustenie po zapnutí Pi je podľa používateľa nastavené a funguje.
 
 1. Vyberte hru kliknutím alebo dotykom mapovaným na kliknutie.
 2. **Memory:** počkajte na sekvenciu rozsvietených polí a zopakujte poradie. Po úspechu pribudne úroveň; chyba zobrazí úroveň ako skóre.
@@ -147,6 +147,12 @@ Po spustení memory.py sa otvorí menu Memory Testing Device s piatimi voľbami.
 6. **Reaction Time:** čakajte na zelenú a potom stlačte plochu; predčasný dotyk vyžaduje opakovanie čakania. Po každom kole pokračujte ďalším dotykom; po piatich kolách sa zobrazí priemer v ms.
 
 Back to Menu je dostupné počas hier. Výsledková obrazovka podporuje Play Again a Back to Menu. Esc ukončí aplikáciu, nie operačný systém.
+
+### Priebeh ovládania
+
+![Stavový diagram menu a hier](../../../assets/diagrams/d4-menu-a-priebeh-hier.png)
+
+*Obrázok: Stavový diagram aplikácie (ilustračný diagram pripravený mimo EA).*
 
 TODO: screenshoty z Pi, overený spôsob zapnutia/vypnutia zariadenia a obsluha bez klávesnice. Vhodnosť pre konkrétny detský vek zostáva neoverená.
 

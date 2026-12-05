@@ -137,11 +137,11 @@ fm_reserved2: ""
 
 ## Ciele MemoBox Junior
 
-- Spojiť dve hry s krátkodobou pamäťou, dotykový displej a Raspberry Pi do stolového prototypu.
+- Spojiť päť hier na pamäť a reakciu, dotykový displej a Raspberry Pi do stolového prototypu.
 - Navrhnúť a vyrobiť vlastný 3D kryt s overenými rozmermi.
 - Zachytiť systémový model a postup výroby tak, aby bolo možné riešenie zopakovať.
 
-Používateľ potvrdil prvú verziu hry otestovanú na Pi a dodané/otestované komponenty. Kryt nie je vytlačený. TODO: schváliť merateľné kritériá dokončenia, termín a rozsah oboch hier.
+Používateľ potvrdil prvú verziu hry otestovanú na Pi a dodané/otestované komponenty. Kryt je hotový. TODO: schváliť merateľné kritériá dokončenia, termín a rozsah oboch hier.
 
 ## Navigácia
 

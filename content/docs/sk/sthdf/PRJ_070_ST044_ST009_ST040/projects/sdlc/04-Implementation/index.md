@@ -137,13 +137,25 @@ fm_reserved2: ""
 
 ## MemoBox Junior – stav etapy
 
-Používateľ potvrdil objednanie, dodanie a testovanie komponentov aj prvú verziu hry na Raspberry Pi. Dodaný je memory.py a päť STL s handoffom; EA a parametrický CAD zdroj ešte chýbajú. Kryt nie je vytlačený.
+Používateľ potvrdil objednanie, dodanie a testovanie komponentov aj prvú verziu hry na Raspberry Pi. Dodaný je memory.py a päť STL s handoffom; EA a parametrický CAD zdroj ešte chýbajú. Kryt je hotový.
 
 ## Podrobné sekcie
 
 - [code structure](./code-structure.md)
 - [setup instructions](./setup-instructions.md)
 - [used technologies](./used-technologies.md)
+
+### Nasadenie aplikácie
+
+![Nasadenie aplikácie](../../../assets/diagrams/d5-nasadenie.png)
+
+*Obrázok: Diagram nasadenia (export z Enterprise Architect).*
+
+### Od zapnutia po hru
+
+![Postup spustenia aplikácie MemoBox Junior](../../../assets/diagrams/d5-postup-spustenia.png)
+
+*Obrázok: Postup spustenia zariadenia (ilustračný diagram pripravený mimo EA). Podľa používateľa je automatické spustenie nastavené a funguje.*
 
 ## Navigácia
 

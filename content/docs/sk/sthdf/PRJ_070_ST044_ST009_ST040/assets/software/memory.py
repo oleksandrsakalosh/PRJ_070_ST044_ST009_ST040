@@ -66,7 +66,7 @@ class TileGame:
 class App:
     def __init__(self):
         pygame.init()
-        pygame.display.set_caption("Memory Testing Device")
+        pygame.display.set_caption("MemoBox Junior")
         self.screen = pygame.display.set_mode((WIDTH, HEIGHT), pygame.FULLSCREEN | pygame.SCALED)
         self.clock = pygame.time.Clock()
         self.font_big = pygame.font.Font(FONT_NAME, 54)
@@ -148,7 +148,7 @@ class App:
                 self.games[self.state].handle_click(pos)
 
     def draw_menu(self, mouse_pos):
-        draw_text(self.screen, "Memory Testing Device", self.font_big, COLOR_TEXT, (WIDTH // 2, 65))
+        draw_text(self.screen, "MemoBox Junior", self.font_big, COLOR_TEXT, (WIDTH // 2, 65))
         draw_text(self.screen, "Choose a game", self.font_small, COLOR_MUTED, (WIDTH // 2, 103))
         for btn in self.menu_buttons.values():
             btn.draw(self.screen, mouse_pos)

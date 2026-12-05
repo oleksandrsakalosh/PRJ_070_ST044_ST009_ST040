@@ -141,17 +141,23 @@ fm_reserved2: ""
 - **Názov:** MemoBox Junior, potvrdený používateľom.
 - **Opis:** samostatné stolové zariadenie s Raspberry Pi a dotykovou obrazovkou pre pamäťové a reakčné hry. Súčasťou zámeru je vlastný kryt vyrobený 3D tlačou a systémový model v EA.
 
+### Princíp projektu
+
+![Princíp projektu MemoBox Junior](../../assets/diagrams/projekt-koncept.png)
+
+*Obrázok: Od dieťaťa cez tréning pamäti a reakcie k zlepšeniu. Zlepšenie je cieľ a hypotéza projektu, nie overený výsledok.*
+
 ### Členovia a evidencia príspevkov
 
 | ST ID | Meno | Potvrdená rola / príspevok |
 |---|---|---|
 | ST044 | Sakalosh Oleksandr, Bc. | Príspevky uvedené nižšie; TODO presný rozsah |
-| ST009 | Lykhachov Yehor, Bc. | Príspevky uvedené nižšie; TODO presný rozsah |
+| ST009 | Lykhachov Yehor, Bc. | Pôvodný návrh, väčšina softvéru, časť diagramov v EA, organizácia projektu, nákup hardvéru (podľa Yehora) |
 | ST040 | Mareček Ján, Bc. | Príspevky uvedené nižšie; TODO presný rozsah |
 
 Používateľ potvrdil účty a mená. Chat dokladá tieto aktivity:
 
-- **ST009 Yehor / upsil00n:** pôvodný návrh, komunikácia o softvéri a EA, výber komponentov.
+- **ST009 Yehor / upsil00n:** pôvodný návrh, väčšina softvéru (herná aplikácia), časť diagramov v EA, organizácia projektu a nákup hardvéru (výber a objednanie komponentov).
 - **ST040 Ján / janinix:** poskytnutie a skúška displeja, zdieľanie modelov a STL, parametre displeja.
 - **ST044 Oleksandr / _signum_:** poster, kontrola montážnych otázok, kontaktovanie SmartLabu a tímový repozitár.
 
@@ -165,7 +171,7 @@ Poster navrhuje hravé používanie v materských školách a pri práci pedagó
 
 ### Rozsah a úspech
 
-Pôvodný rozsah: Memory a Chimp. Dodaný kód navyše implementuje Whack-a-Mole, Rock-Paper-Scissors a Reaction Time, spolu päť hier. Automatické spustenie po zapnutí, fyzický kryt a dokumentácia zostávajú súčasťou zámeru; boot konfigurácia nie je dodaná. Kritériá prevzatia sú zatiaľ návrh: pôvodné dve hry ovládateľné na cieľovom displeji, funkčný štart, komponenty bez kolízií v kryte, zdokumentované výsledky testov. TODO schváliť s tímom.
+Pôvodný rozsah: Memory a Chimp. Dodaný kód navyše implementuje Whack-a-Mole, Rock-Paper-Scissors a Reaction Time, spolu päť hier. Automatické spustenie po zapnutí a fyzický kryt sú podľa používateľa hotové; dokumentácia zostáva súčasťou zámeru. Konfigurácia automatického spustenia nie je súčasťou repozitára. Kritériá prevzatia sú zatiaľ návrh: pôvodné dve hry ovládateľné na cieľovom displeji, funkčný štart, komponenty bez kolízií v kryte, zdokumentované výsledky testov. TODO schváliť s tímom.
 
 Mimo doloženého rozsahu zostávajú cloudové účty, klinická diagnostika, overené zlepšenie pamäti a komerčné nasadenie.
 
@@ -173,11 +179,11 @@ Mimo doloženého rozsahu zostávajú cloudové účty, klinická diagnostika, o
 
 1. Doplniť EA a parametrický CAD; označiť verziu dodaného kódu a STL.
 2. Skontrolovať rozmery displeja, dosky, otvorov a priestor HDMI.
-3. Dohodnúť SmartLab, materiál a parametre tlače.
+3. Dohodnúť tlač krytu v SmartLabe, materiál a parametre tlače.
 4. Vytlačiť, zmontovať a vykonať integračné skúšky.
 5. Pripraviť demo, výsledky a prezentáciu.
 
-TODO: termíny, zodpovednosti, rozpočet a týždenná kapacita. Približne 100 EUR zo septembrového chatu bol iba orientačný AI odhad.
+**Časový rámec:** celý projekt sa realizuje za menej ako tri mesiace (údaj používateľa). **Rozpočet:** približne 80 EUR na všetko (údaj používateľa). TODO: presné termíny, zodpovednosti a týždenná kapacita.
 
 ### Riziká a ďalšie kroky
 

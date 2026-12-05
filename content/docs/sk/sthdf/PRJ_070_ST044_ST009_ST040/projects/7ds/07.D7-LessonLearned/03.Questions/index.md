@@ -138,8 +138,8 @@ fm_reserved2: ""
 ## Otvorené otázky
 
 1. Ktorý kolega dodá EA a editovateľný CAD a potvrdí revíziu dodaného memory.py/STL?
-2. Aké sú presné modely Pi/displeja a výsledky ich skúšok?
-3. Bola overená každá hra, skórovanie a kiosk startup?
+2. ~~Aké sú presné modely Pi/displeja?~~ Zodpovedané: Raspberry Pi 3 Model A+ a Elecrow 5" displej (800×480). Formálne výsledky skúšok chýbajú.
+3. ~~Bola overená každá hra a autostart?~~ Zodpovedané: všetkých päť hier aj autostart bolo overených ručne; automatické testy neexistujú.
 4. Aký je termín a materiál výroby, rozpočet a deadline odovzdania?
 5. Vyžaduje sa a plánuje sa druhá výrobná technológia?
 6. Kto je potvrdený cieľový používateľ a aký vek má zariadenie podporovať?

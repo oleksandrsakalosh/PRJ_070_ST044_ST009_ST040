@@ -143,7 +143,7 @@ fm_reserved2: ""
 4. Pripraviť zálohu microSD a postup obnovy.
 5. Uložiť montážne fotografie, video a známe obmedzenia.
 
-TODO: prvá overená verzia, zodpovedná osoba a dátum. Nasadenie ani vydanie zatiaľ nie je doložené.
+TODO: prvá overená verzia, zodpovedná osoba a dátum. Prototyp je nasadený na zariadení; formálne vydanie a verzia zatiaľ nie sú doložené; testy T01–T08 prešli ručne (podľa ST009).
 
 ## Navigácia
 

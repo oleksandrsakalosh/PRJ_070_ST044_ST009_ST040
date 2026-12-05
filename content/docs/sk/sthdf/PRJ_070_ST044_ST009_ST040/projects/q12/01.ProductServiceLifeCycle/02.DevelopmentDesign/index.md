@@ -137,7 +137,7 @@ fm_reserved2: ""
 
 ## Stav a hodnota etapy
 
-Vývoj prepája hernú aplikáciu, elektroniku a kryt. Prvá verzia je podľa používateľa testovaná na Pi, fyzický kryt nie je vytlačený.
+Vývoj prepája hernú aplikáciu, elektroniku a kryt. Prvá verzia je podľa používateľa testovaná na Pi, fyzický kryt je hotový.
 
 ## Podrobné sekcie
 

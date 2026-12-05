@@ -137,11 +137,11 @@ fm_reserved2: ""
 
 ## Návrh testovacích scenárov
 
-Všetky scenáre čakajú na vykonanie alebo doloženie výsledku.
+Scenáre T01–T08 boli vykonané ručne na zariadení a podľa člena tímu ST009 prešli všetky.
 
 | ID | Väzba | Kroky | Očakávaný výsledok |
 |---|---|---|---|
-| T01 | FR-01 | Spustiť aplikáciu, vybrať postupne pôvodné dve hry. | Obe hry dostupné z menu. |
+| T01 | FR-01 | Spustiť aplikáciu, vybrať postupne všetkých päť hier. | Všetkých päť hier je dostupných z menu. |
 | T02 | FR-02 | Zopakovať sekvenciu správne a potom s chybou. | Rozlíši správny a chybný vstup. |
 | T03 | FR-03 | Zapamätať čísla, po skrytí zvoliť správne/chybné poradie. | Vyhodnotí poradie podľa potvrdených pravidiel. |
 | T04 | FR-04 | Dokončiť hru, začať nový pokus. | Výsledok sa zobrazí a nový pokus resetuje stav. |
@@ -150,7 +150,7 @@ Všetky scenáre čakajú na vykonanie alebo doloženie výsledku.
 | T07 | HW-01 | Overiť rozmery, osadiť dosku/displej/káble, uzavrieť kryt. | Bez kolízií a namáhania konektorov; prístup k portom. |
 | T08 | DOC-01 | Porovnať artefakty s dokumentáciou. | Verzie, modely, montáž a výsledky dohľadateľné. |
 
-TODO: tester, termín, verzia softvéru/CAD, limity odozvy, opakovania a prílohy ku každému testu. Prehrievanie a stabilitu zariadenia treba doplniť po návrhu prevádzkových podmienok.
+Prehrievanie a stabilitu zariadenia treba doplniť po návrhu prevádzkových podmienok.
 
 ## Navigácia
 

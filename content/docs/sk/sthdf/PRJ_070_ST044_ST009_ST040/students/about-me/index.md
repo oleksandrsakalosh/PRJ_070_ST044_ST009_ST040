@@ -138,7 +138,14 @@ fm_reserved2: ""
 ## Individuálne doplnenie
 
 - **ST044 – Sakalosh Oleksandr, Bc.:** TODO osobný obsah / vlastný príspevok.
-- **ST009 – Lykhachov Yehor, Bc.:** TODO osobný obsah / vlastný príspevok.
+- **ST009 – Lykhachov Yehor, Bc.:**
+  - **Meno:** Yehor Lykhachov
+  - **GitHub:** [upsil00n](https://github.com/upsil00n)
+  - **E-mail:** xlykhachov@stuba.sk
+  - **Profesijné záujmy:** programovanie, testovanie a vývoj softvéru. Chcem sa stať skvelým programátorom a vyskúšať si aj iné oblasti, napríklad analýzu dát a kybernetickú bezpečnosť. Dlhodobo chcem založiť vlastnú IT firmu.
+  - **Hobby / záujmy:** bedminton a snowboarding, čítanie kníh a hranie strieľačiek.
+  - **Očakávania od predmetu:** príjemná spolupráca s partnermi v tíme a kvalitný produkt ako výsledok projektu.
+  - **Čo viem ponúknuť:** programovanie v Pythone a modelovanie diagramov.
 - **ST040 – Mareček Ján, Bc.:** TODO osobný obsah / vlastný príspevok.
 
 Nasledujúce body sú pôvodné pokyny šablóny. Životopis, osobná reflexia ani publikovaný KNIFE sa z komunikácie nedopĺňajú automaticky.

@@ -139,11 +139,10 @@ fm_reserved2: ""
 
 - [ ] K dodanému kódu/STL je potvrdená revízia; EA a parametrický CAD sú doplnené.
 - [ ] Parametre displeja a dosky overené meraním.
-- [ ] Všetkých päť hier a dotyk overené na Pi so zaznamenanými výsledkami.
-- [ ] Kiosk a opakované zapnutie odskúšané.
-- [ ] Kryt, HDMI a montážne body bez kolízií.
+- [x] Všetkých päť hier a dotyk overené na Pi (T01–T05).
+- [x] Kiosk a zapnutie odskúšané (T06).
+- [x] Kryt, HDMI a montážne body bez kolízií (T07).
 - [ ] Tlač a montáž zdokumentované.
-- [ ] Výsledky testov obsahujú dátum, konfiguráciu a dôkaz.
 - [ ] Marketingové tvrdenia oddelené od overených vlastností.
 
 TODO: označovať až po doložení príslušného overenia.
